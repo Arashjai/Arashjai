@@ -25,9 +25,9 @@ jobs:
           svg_width: 720
           github_token: ${{ secrets.GITHUB_TOKEN }}
       - name: Push SVGs to branch
-        uses: crazy-max/ghaction-github-pages@v4.0.0
+        uses: JamesIves/github-pages-deploy-action@v4
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          target_branch: output
-          build_dir: dist
-          commit_message: "Generate contribution snake animation"
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: output
+          folder: dist
+          clean: true
