@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%"/>
 
-<a href="https://arashjanati.com"><img src="https://img.shields.io/badge/PORTFOLIO-arashjanati.com-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white" /></a> <a href="https://t.me/ARASHJAI"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="mailto:arashjannatabadi@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/ARASHJAI"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a> <a href="https://github.com/Arashjai"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a> <a href="mailto:arashjannatabadi@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
@@ -15,7 +15,7 @@ I'm **Arash Jannatabadi**, a web designer & developer and mobile repair technici
 - 💼 Web development experience with **Next.js, React, JavaScript, HTML & CSS**
 - 🔧 1.5 years of hands-on mobile phone repair and hardware/software troubleshooting
 - 📈 2 years of active trading in financial markets, especially Forex
-- 🌐 Built my own bilingual (English/Persian) portfolio at [arashjanati.com](https://arashjanati.com)
+- 🌐 Built a bilingual (English/Persian) portfolio with Next.js 15, React 19 & next-intl
 - 💬 Ask me about Next.js, React, Python, Bash, Linux, or Forex/TradingView
 
 ---
@@ -71,7 +71,7 @@ I'm **Arash Jannatabadi**, a web designer & developer and mobile repair technici
 
 | Project | Description |
 |---|---|
-| **[Personal Portfolio](https://arashjanati.com)** | Bilingual (EN/FA) portfolio built with Next.js 15, React 19 & next-intl — day/night theme, animated background, live GitHub repo discovery, printable resume |
+| **Personal Portfolio** | Bilingual (EN/FA) portfolio built with Next.js 15, React 19 & next-intl — day/night theme, animated background, live GitHub repo discovery, printable resume |
 | **[Python Practice](https://github.com/Arashjai/PYTHON-PRACTICE)** | Collection of Python exercises covering strings, data structures, and problem-solving fundamentals |
 | **[Game Math with Python](https://github.com/Arashjai/GAME-MATH-WITH-PYTHON)** | Exploring the mathematics behind games — probability, expected value, and game theory calculations |
 
@@ -93,7 +93,7 @@ I'm **Arash Jannatabadi**, a web designer & developer and mobile repair technici
 
 ### 📫 Get in Touch
 
-<a href="https://arashjanati.com"><img src="https://img.shields.io/badge/Website-arashjanati.com-6366f1?style=flat-square" /></a> <a href="https://t.me/ARASHJAI"><img src="https://img.shields.io/badge/Telegram-@ARASHJAI-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="mailto:arashjannatabadi@gmail.com"><img src="https://img.shields.io/badge/Email-arashjannatabadi%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://t.me/ARASHJAI"><img src="https://img.shields.io/badge/Telegram-@ARASHJAI-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a> <a href="https://github.com/Arashjai"><img src="https://img.shields.io/badge/GitHub-Arashjai-181717?style=flat-square&logo=github&logoColor=white" /></a> <a href="mailto:arashjannatabadi@gmail.com"><img src="https://img.shields.io/badge/Email-arashjannatabadi%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,100:6366f1&height=100&section=footer" width="100%"/>
 
